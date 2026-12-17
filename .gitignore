@@ -1,8 +1,0 @@
-__pycache__/
-*.pyc
-.vscode/
-venv/
-.DS_Store
-*.tmp
-*.csv
-g_*.png
